@@ -6,7 +6,7 @@ This project is developed by our CommunityHub team.
 | Name | GitHub Username | Assigned Feature |
 |---|---|---|
 | Kelvin Kiarie | KiaNova52 | Profile API + User Model |
-| Member 2 | GitHub username | Their assigned feature |
+| Milkias Zeresenay | milkiaszeresenayant-ux  |  Their assigned feature |
 | Member 3 | GitHub username | Their assigned feature |
 
 ## Contributions
